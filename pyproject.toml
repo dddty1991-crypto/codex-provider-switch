@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "codex-provider-switch"
+version = "0.1.0"
+description = "Switch the model provider Codex uses, without hand-editing config.toml"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+keywords = ["codex", "cli", "llm", "provider"]
+
+[project.scripts]
+codex-switch = "codex_provider_switch.cli:main"
+
+[tool.setuptools]
+packages = ["codex_provider_switch"]
